@@ -20,7 +20,7 @@
 # SOFTWARE.
 
 [toolchain]
-channel = "nightly-2026-12-17"
+channel = "nightly-2026-12-18"
 profile = "minimal"
 components = [
     "rustc",
